@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EV SmartCharge AI — Predictive Analytics for EV Charging Demand in Smart Cities</title>
+  <link rel="stylesheet" href="/static/vendor/leaflet.css" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="/static/vendor/tailwindcss.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#05080f',
+            charcoal: '#0b1120',
+            navycard: '#111a2e',
+            evgreen: '#00e676',
+            evemerald: '#10b981',
+            evcyan: '#06b6d4',
+          },
+          fontFamily: {
+            sans: ['Inter', 'Segoe UI', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Consolas', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-obsidian text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <div id="root">
+    <div class="min-h-screen flex items-center justify-center bg-obsidian text-slate-300">
+      <div class="flex flex-col items-center gap-4">
+        <div class="w-12 h-12 rounded-full border-4 border-emerald-500/30 border-t-emerald-400 animate-spin"></div>
+        <p class="text-sm tracking-wider uppercase text-emerald-400 font-semibold">Initializing EV SmartCharge AI...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/vendor/react.production.min.js"></script>
+  <script src="/static/vendor/react-dom.production.min.js"></script>
+  <script src="/static/vendor/htm.umd.js"></script>
+  <script src="/static/vendor/chart.umd.min.js"></script>
+  <script src="/static/vendor/leaflet.js"></script>
+  <script src="/static/vendor/lucide.min.js"></script>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/components.js"></script>
+  <script src="/static/js/pages_public.js"></script>
+  <script src="/static/js/pages_user.js"></script>
+  <script src="/static/js/pages_analytics.js"></script>
+  <script src="/static/js/pages_admin.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

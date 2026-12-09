@@ -1,0 +1,487 @@
+{
+  "dataset_info": {
+    "source": "Synthetic Demonstration Dataset (ml/data/synthetic_ev_charging_demand.csv)",
+    "is_simulated": true,
+    "disclaimer": "Trained on a synthetic smart-city demonstration dataset simulating 120 days of hourly EV charging demand across 10 urban stations. Metrics below are genuinely computed on the chronological 20% held-out test split.",
+    "total_rows": 28570,
+    "train_rows": 22850,
+    "test_rows": 5720,
+    "date_range": "2026-08-11 23:00:00 to 2026-12-08 23:00:00"
+  },
+  "best_model": "XGBoost Regressor",
+  "models_comparison": [
+    {
+      "model": "XGBoost Regressor",
+      "target": "Charging Demand (kWh)",
+      "mae": 12.022,
+      "rmse": 19.761,
+      "r2_score": 0.9768,
+      "sessions_r2": 0.9813
+    },
+    {
+      "model": "Random Forest Regressor",
+      "target": "Charging Demand (kWh)",
+      "mae": 12.211,
+      "rmse": 20.636,
+      "r2_score": 0.9747
+    },
+    {
+      "model": "Ridge Regression (Linear Baseline)",
+      "target": "Charging Demand (kWh)",
+      "mae": 18.839,
+      "rmse": 30.482,
+      "r2_score": 0.9449
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "prev_day_same_hour_kwh",
+      "importance": 0.6222
+    },
+    {
+      "feature": "prev_hour_demand_kwh",
+      "importance": 0.2259
+    },
+    {
+      "feature": "total_slots",
+      "importance": 0.0411
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0294
+    },
+    {
+      "feature": "max_kw",
+      "importance": 0.0203
+    },
+    {
+      "feature": "rolling_3h_demand_kwh",
+      "importance": 0.014
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.0117
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0115
+    },
+    {
+      "feature": "zone_code",
+      "importance": 0.0076
+    },
+    {
+      "feature": "station_id",
+      "importance": 0.0059
+    },
+    {
+      "feature": "weather_code",
+      "importance": 0.0053
+    },
+    {
+      "feature": "temperature_c",
+      "importance": 0.0032
+    },
+    {
+      "feature": "month",
+      "importance": 0.0018
+    }
+  ],
+  "actual_vs_predicted_test": [
+    {
+      "timestamp": "12-07 00:00",
+      "actual_kwh": 535.42,
+      "xgb_predicted_kwh": 553.71,
+      "rf_predicted_kwh": 575.01
+    },
+    {
+      "timestamp": "12-07 01:00",
+      "actual_kwh": 423.79,
+      "xgb_predicted_kwh": 436.5,
+      "rf_predicted_kwh": 444.38
+    },
+    {
+      "timestamp": "12-07 02:00",
+      "actual_kwh": 424.82,
+      "xgb_predicted_kwh": 415.1,
+      "rf_predicted_kwh": 411.64
+    },
+    {
+      "timestamp": "12-07 03:00",
+      "actual_kwh": 458.27,
+      "xgb_predicted_kwh": 456.49,
+      "rf_predicted_kwh": 445.44
+    },
+    {
+      "timestamp": "12-07 04:00",
+      "actual_kwh": 437.38,
+      "xgb_predicted_kwh": 480.8,
+      "rf_predicted_kwh": 486.9
+    },
+    {
+      "timestamp": "12-07 05:00",
+      "actual_kwh": 518.47,
+      "xgb_predicted_kwh": 514.55,
+      "rf_predicted_kwh": 530.09
+    },
+    {
+      "timestamp": "12-07 06:00",
+      "actual_kwh": 672.66,
+      "xgb_predicted_kwh": 690.27,
+      "rf_predicted_kwh": 722.75
+    },
+    {
+      "timestamp": "12-07 07:00",
+      "actual_kwh": 1007.45,
+      "xgb_predicted_kwh": 1034.68,
+      "rf_predicted_kwh": 975.08
+    },
+    {
+      "timestamp": "12-07 08:00",
+      "actual_kwh": 1590.09,
+      "xgb_predicted_kwh": 1563.18,
+      "rf_predicted_kwh": 1531.09
+    },
+    {
+      "timestamp": "12-07 09:00",
+      "actual_kwh": 2053.94,
+      "xgb_predicted_kwh": 1939.05,
+      "rf_predicted_kwh": 1975.76
+    },
+    {
+      "timestamp": "12-07 10:00",
+      "actual_kwh": 2162.67,
+      "xgb_predicted_kwh": 2050.02,
+      "rf_predicted_kwh": 2105.59
+    },
+    {
+      "timestamp": "12-07 11:00",
+      "actual_kwh": 2179.7,
+      "xgb_predicted_kwh": 2045.31,
+      "rf_predicted_kwh": 2000.87
+    },
+    {
+      "timestamp": "12-07 12:00",
+      "actual_kwh": 1901.49,
+      "xgb_predicted_kwh": 1902.88,
+      "rf_predicted_kwh": 1931.08
+    },
+    {
+      "timestamp": "12-07 13:00",
+      "actual_kwh": 1859.11,
+      "xgb_predicted_kwh": 1856.66,
+      "rf_predicted_kwh": 1868.32
+    },
+    {
+      "timestamp": "12-07 14:00",
+      "actual_kwh": 1872.95,
+      "xgb_predicted_kwh": 1845.67,
+      "rf_predicted_kwh": 1775.03
+    },
+    {
+      "timestamp": "12-07 15:00",
+      "actual_kwh": 1664.16,
+      "xgb_predicted_kwh": 1640.81,
+      "rf_predicted_kwh": 1695.11
+    },
+    {
+      "timestamp": "12-07 16:00",
+      "actual_kwh": 1488.18,
+      "xgb_predicted_kwh": 1545.36,
+      "rf_predicted_kwh": 1597.4
+    },
+    {
+      "timestamp": "12-07 17:00",
+      "actual_kwh": 1727.18,
+      "xgb_predicted_kwh": 1719.46,
+      "rf_predicted_kwh": 1686.17
+    },
+    {
+      "timestamp": "12-07 18:00",
+      "actual_kwh": 2407.22,
+      "xgb_predicted_kwh": 2403.63,
+      "rf_predicted_kwh": 2323.32
+    },
+    {
+      "timestamp": "12-07 19:00",
+      "actual_kwh": 2807.15,
+      "xgb_predicted_kwh": 2846.64,
+      "rf_predicted_kwh": 2762.73
+    },
+    {
+      "timestamp": "12-07 20:00",
+      "actual_kwh": 3014.62,
+      "xgb_predicted_kwh": 2882.96,
+      "rf_predicted_kwh": 2830.12
+    },
+    {
+      "timestamp": "12-07 21:00",
+      "actual_kwh": 2376.82,
+      "xgb_predicted_kwh": 2486.46,
+      "rf_predicted_kwh": 2466.8
+    },
+    {
+      "timestamp": "12-07 22:00",
+      "actual_kwh": 1628.27,
+      "xgb_predicted_kwh": 1689.15,
+      "rf_predicted_kwh": 1635.95
+    },
+    {
+      "timestamp": "12-07 23:00",
+      "actual_kwh": 1002.02,
+      "xgb_predicted_kwh": 997.41,
+      "rf_predicted_kwh": 1008.59
+    },
+    {
+      "timestamp": "12-08 00:00",
+      "actual_kwh": 563.46,
+      "xgb_predicted_kwh": 561.74,
+      "rf_predicted_kwh": 557.03
+    },
+    {
+      "timestamp": "12-08 01:00",
+      "actual_kwh": 454.42,
+      "xgb_predicted_kwh": 431.73,
+      "rf_predicted_kwh": 438.39
+    },
+    {
+      "timestamp": "12-08 02:00",
+      "actual_kwh": 402.07,
+      "xgb_predicted_kwh": 415.64,
+      "rf_predicted_kwh": 418.33
+    },
+    {
+      "timestamp": "12-08 03:00",
+      "actual_kwh": 454.95,
+      "xgb_predicted_kwh": 450.95,
+      "rf_predicted_kwh": 432.18
+    },
+    {
+      "timestamp": "12-08 04:00",
+      "actual_kwh": 455.16,
+      "xgb_predicted_kwh": 472.68,
+      "rf_predicted_kwh": 473.87
+    },
+    {
+      "timestamp": "12-08 05:00",
+      "actual_kwh": 558.59,
+      "xgb_predicted_kwh": 524.14,
+      "rf_predicted_kwh": 525.13
+    },
+    {
+      "timestamp": "12-08 06:00",
+      "actual_kwh": 651.62,
+      "xgb_predicted_kwh": 711.9,
+      "rf_predicted_kwh": 710.31
+    },
+    {
+      "timestamp": "12-08 07:00",
+      "actual_kwh": 1063.42,
+      "xgb_predicted_kwh": 984.24,
+      "rf_predicted_kwh": 968.68
+    },
+    {
+      "timestamp": "12-08 08:00",
+      "actual_kwh": 1726.57,
+      "xgb_predicted_kwh": 1641.64,
+      "rf_predicted_kwh": 1614.44
+    },
+    {
+      "timestamp": "12-08 09:00",
+      "actual_kwh": 2071.24,
+      "xgb_predicted_kwh": 2092.69,
+      "rf_predicted_kwh": 2080.22
+    },
+    {
+      "timestamp": "12-08 10:00",
+      "actual_kwh": 2143.51,
+      "xgb_predicted_kwh": 2126.68,
+      "rf_predicted_kwh": 2114.98
+    },
+    {
+      "timestamp": "12-08 11:00",
+      "actual_kwh": 1955.7,
+      "xgb_predicted_kwh": 1978.46,
+      "rf_predicted_kwh": 1978.7
+    },
+    {
+      "timestamp": "12-08 12:00",
+      "actual_kwh": 1913.1,
+      "xgb_predicted_kwh": 1804.69,
+      "rf_predicted_kwh": 1842.78
+    },
+    {
+      "timestamp": "12-08 13:00",
+      "actual_kwh": 1882.35,
+      "xgb_predicted_kwh": 1795.52,
+      "rf_predicted_kwh": 1796.73
+    },
+    {
+      "timestamp": "12-08 14:00",
+      "actual_kwh": 1704.93,
+      "xgb_predicted_kwh": 1768.13,
+      "rf_predicted_kwh": 1762.6
+    },
+    {
+      "timestamp": "12-08 15:00",
+      "actual_kwh": 1599.77,
+      "xgb_predicted_kwh": 1592.58,
+      "rf_predicted_kwh": 1632.21
+    },
+    {
+      "timestamp": "12-08 16:00",
+      "actual_kwh": 1461.29,
+      "xgb_predicted_kwh": 1469.99,
+      "rf_predicted_kwh": 1493.62
+    },
+    {
+      "timestamp": "12-08 17:00",
+      "actual_kwh": 1702.26,
+      "xgb_predicted_kwh": 1673.6,
+      "rf_predicted_kwh": 1663.82
+    },
+    {
+      "timestamp": "12-08 18:00",
+      "actual_kwh": 2356.52,
+      "xgb_predicted_kwh": 2342.66,
+      "rf_predicted_kwh": 2330.45
+    },
+    {
+      "timestamp": "12-08 19:00",
+      "actual_kwh": 2742.93,
+      "xgb_predicted_kwh": 2822.93,
+      "rf_predicted_kwh": 2815.79
+    },
+    {
+      "timestamp": "12-08 20:00",
+      "actual_kwh": 2992.63,
+      "xgb_predicted_kwh": 2845.11,
+      "rf_predicted_kwh": 2830.76
+    },
+    {
+      "timestamp": "12-08 21:00",
+      "actual_kwh": 2249.07,
+      "xgb_predicted_kwh": 2367.44,
+      "rf_predicted_kwh": 2353.07
+    },
+    {
+      "timestamp": "12-08 22:00",
+      "actual_kwh": 1571.12,
+      "xgb_predicted_kwh": 1576.25,
+      "rf_predicted_kwh": 1558.14
+    },
+    {
+      "timestamp": "12-08 23:00",
+      "actual_kwh": 964.11,
+      "xgb_predicted_kwh": 990.96,
+      "rf_predicted_kwh": 983.22
+    }
+  ],
+  "hourly_profile": {
+    "hours": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "all_days_avg_kwh": [
+      54.07,
+      42.83,
+      40.41,
+      41.39,
+      44.37,
+      51.11,
+      67.2,
+      101.92,
+      153.72,
+      194.26,
+      199.77,
+      182.86,
+      171.83,
+      174.04,
+      171.3,
+      156.41,
+      146.65,
+      168.71,
+      226.01,
+      277.89,
+      283.52,
+      228.37,
+      153.47,
+      93.83
+    ],
+    "weekday_avg_kwh": [
+      54.6,
+      43.53,
+      41.02,
+      42.03,
+      45.31,
+      52.01,
+      68.64,
+      104.28,
+      158.69,
+      201.53,
+      207.99,
+      190.86,
+      177.86,
+      177.69,
+      172.62,
+      155.3,
+      145.48,
+      168.89,
+      228.44,
+      282.14,
+      289.41,
+      232.88,
+      156.69,
+      95.73
+    ],
+    "weekend_avg_kwh": [
+      52.72,
+      41.1,
+      38.91,
+      39.78,
+      42.01,
+      48.87,
+      63.61,
+      96.01,
+      141.29,
+      176.07,
+      179.22,
+      162.86,
+      156.75,
+      164.91,
+      168.01,
+      159.19,
+      149.57,
+      168.25,
+      219.93,
+      267.25,
+      268.8,
+      217.09,
+      145.44,
+      89.01
+    ]
+  },
+  "trained_at": "2026-12-09T20:31:11.590258"
+}
