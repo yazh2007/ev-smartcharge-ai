@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .env
 ev_smartcharge.db
+.tools/
