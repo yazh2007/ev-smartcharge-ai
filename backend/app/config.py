@@ -19,7 +19,9 @@ _load_dotenv(PROJECT_ROOT / ".env")
 DEFAULT_DB_PATH = PROJECT_ROOT / "ev_smartcharge.db"
 DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{DEFAULT_DB_PATH.as_posix()}")
 if DATABASE_URL.startswith("postgres://"):
-    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
+    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql+psycopg://", 1)
+elif DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg://", 1)
 
 SECRET_KEY = os.getenv("SECRET_KEY", "ev-smartcharge-ai-dev-secret-key-change-in-prod-9f4a2c")
 ALGORITHM = "HS256"

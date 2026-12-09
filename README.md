@@ -127,7 +127,7 @@ By default, the app uses a zero-config portable SQLite database (`ev_smartcharge
    ```env
    DATABASE_URL=mysql+pymysql://root:your_password@localhost:3306/ev_smartcharge
    ```
-   *(For PostgreSQL, install `psycopg2-binary` and set `postgresql://...`)*
+   *(For PostgreSQL, install `psycopg[binary]` and set `postgresql://...`; the app selects the psycopg 3 driver.)*
 
 ---
 
